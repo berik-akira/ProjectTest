@@ -47,7 +47,9 @@ class Box<T> {
         return value;
     }
 }
-
+class testUser {
+    String name;
+}
 
 class User {
     String name;
